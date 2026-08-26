@@ -16,7 +16,6 @@ from io import StringIO
 from typing import Any, Dict, List, Optional
 
 import configobj
-
 from cloudinit import subp, temp_utils, util
 from cloudinit.net import (
     find_fallback_nic,
