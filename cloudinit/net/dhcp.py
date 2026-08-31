@@ -21,6 +21,8 @@ from cloudinit import subp, temp_utils, util
 from cloudinit.net import (
     find_fallback_nic,
     get_devicelist,
+    find_fallback_nic,
+    get_devicelist,
     get_ib_interface_hwaddr,
     get_interface_mac,
     is_ib_interface,
