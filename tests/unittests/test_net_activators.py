@@ -5,6 +5,7 @@ from unittest.mock import patch
 
 import pytest
 
+from cloudinit import __version__ as _civersion
 from cloudinit.net.activators import (
     DEFAULT_PRIORITY,
     NAME_TO_ACTIVATOR,
