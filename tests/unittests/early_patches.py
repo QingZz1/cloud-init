@@ -14,7 +14,7 @@ def wrapped_lru_cache(*args, **kwargs):
             func = a[0]
         else:
             raise NotImplementedError("cannot find cached func")
-        new_func = old_lru_cache(*args, **kwargs)(*a, **k)
+        new_func = old_lru_cache(*args, **kwargs)(*args, **kwargs)
 
         # Without this check, we'll also store stdlib functions with @lru_cache
         if "cloudinit" in func.__module__:
